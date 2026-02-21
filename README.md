@@ -14,3 +14,6 @@ Output
 ```
 
 _© 2022 XYZ, Inc._
+
+
+<!-- Revert note: Reviewed and verified simple interest formula -->
